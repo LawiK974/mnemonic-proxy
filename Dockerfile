@@ -9,7 +9,7 @@ COPY pyproject.toml README.md LICENSE ./
 COPY ctxproxy/ ctxproxy/
 COPY examples/ examples/
 COPY dashboard/ dashboard/
-RUN pip install --no-cache-dir .
+RUN pip install --no-cache-dir .[exact]
 
 ENV UPSTREAM=http://127.0.0.1:8095 \
     API_KEY= \
